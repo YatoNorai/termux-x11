@@ -3,17 +3,17 @@
 -dontobfuscate
 
 # Keep classes/members referenced from JNI (FindClass/GetMethodID/RegisterNatives) + main entrypoint
--keep class com.termux.x11.LorieView {
+-keep class com.layer.ide.x11.LorieView {
     native <methods>;
     void resetIme();
 }
 
--keep class com.termux.x11.MainActivity {
-    public static com.termux.x11.MainActivity getInstance();
+-keep class com.layer.ide.x11.MainActivity {
+    public static com.layer.ide.x11.MainActivity getInstance();
     void clientConnectedStateChanged();
 }
 
--keep class com.termux.x11.CmdEntryPoint {
+-keep class com.layer.ide.x11.CmdEntryPoint {
     public static void main(java.lang.String[]);
 }
 

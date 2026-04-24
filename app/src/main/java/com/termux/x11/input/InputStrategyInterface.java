@@ -2,7 +2,7 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-package com.termux.x11.input;
+package com.layer.ide.x11.input;
 
 import android.content.Context;
 import android.graphics.PointF;

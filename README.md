@@ -91,8 +91,8 @@ Do not forget to disable SELinux
 ```
 setenforce 0
 export TMPDIR=/path/to/chroot/container/tmp
-export CLASSPATH=$(/system/bin/pm path com.termux.x11 | cut -d: -f2)
-/system/bin/app_process / --nice-name=termux-x11 com.termux.x11.CmdEntryPoint :0
+export CLASSPATH=$(/system/bin/pm path com.layer.ide.x11 | cut -d: -f2)
+/system/bin/app_process / --nice-name=termux-x11 com.layer.ide.x11.CmdEntryPoint :0
 ```
 
 ### Force stopping X server (running in termux background, not an activity)
@@ -105,11 +105,11 @@ pkill termux-x11
 ### Closing Android activity (running in foreground, not X server)
 
 ```
-am broadcast -a com.termux.x11.ACTION_STOP -p com.termux.x11
+am broadcast -a com.layer.ide.x11.ACTION_STOP -p com.layer.ide.x11
 ```
 
 ### Logs
-If you need to obtain logs from the `com.termux.x11` application,
+If you need to obtain logs from the `com.layer.ide.x11` application,
 set the `TERMUX_X11_DEBUG` environment variable to 1, like this:
 `TERMUX_X11_DEBUG=1 termux-x11 :0`
 

@@ -2,7 +2,7 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-package com.termux.x11.input;
+package com.layer.ide.x11.input;
 
 import static android.view.InputDevice.KEYBOARD_TYPE_ALPHABETIC;
 import static android.view.KeyEvent.KEYCODE_BACK;
@@ -31,11 +31,11 @@ import androidx.annotation.IntDef;
 import androidx.core.app.NotificationCompat;
 import androidx.core.math.MathUtils;
 
-import com.termux.x11.LoriePreferences;
-import com.termux.x11.LorieView;
-import com.termux.x11.MainActivity;
-import com.termux.x11.Prefs;
-import com.termux.x11.utils.SamsungDexUtils;
+import com.layer.ide.x11.LoriePreferences;
+import com.layer.ide.x11.LorieView;
+import com.layer.ide.x11.MainActivity;
+import com.layer.ide.x11.Prefs;
+import com.layer.ide.x11.utils.SamsungDexUtils;
 
 import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolicy;

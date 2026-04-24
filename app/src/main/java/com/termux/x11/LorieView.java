@@ -1,4 +1,4 @@
-package com.termux.x11;
+package com.layer.ide.x11;
 
 import android.annotation.SuppressLint;
 import android.app.Activity;
@@ -49,8 +49,8 @@ import androidx.annotation.Keep;
 import androidx.annotation.NonNull;
 import androidx.core.math.MathUtils;
 
-import com.termux.x11.input.InputStub;
-import com.termux.x11.input.TouchInputHandler;
+import com.layer.ide.x11.input.InputStub;
+import com.layer.ide.x11.input.TouchInputHandler;
 
 import java.util.Set;
 import java.util.concurrent.Executor;

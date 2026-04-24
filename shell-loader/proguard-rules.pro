@@ -2,6 +2,6 @@
 
 -dontobfuscate
 
--keep class com.termux.x11.Loader {
+-keep class com.layer.ide.x11.Loader {
     public static void main(java.lang.String[]);
 }

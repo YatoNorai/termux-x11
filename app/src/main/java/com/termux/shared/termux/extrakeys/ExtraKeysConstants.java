@@ -1,4 +1,4 @@
-package com.termux.shared.termux.extrakeys;
+package com.layer.ide.shared.termux.extrakeys;
 
 import android.view.KeyEvent;
 
